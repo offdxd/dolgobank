@@ -1,0 +1,11 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="dolgobank"
+version="${mod_version}"
+displayName="Долгобанк"
+description='''
+Городской симулятор: стартовый баланс, долги, HUD и стоимость предметов.
+'''
